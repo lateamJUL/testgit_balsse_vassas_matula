@@ -4,6 +4,6 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("A : Martin Balsse");
         System.out.println("B : a compléter");
-        System.out.println("C : a compléter");
+        System.out.println("C : Mathieu Matula");
     }
 }
