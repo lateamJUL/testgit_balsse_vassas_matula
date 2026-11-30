@@ -6,3 +6,5 @@ Groupe :
 - A : Martin Balsse (lateamJUL)
 - B : Ethan Vassas (ethan0102030405060708090)
 - C : Mathieu Matula (mathieumatula)
+
+Demonstration push et pull faite le 30/11.
