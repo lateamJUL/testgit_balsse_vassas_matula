@@ -1,1 +1,1 @@
-Objectif = a definir
+Objectif = tester ensemble.
